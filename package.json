@@ -1,0 +1,24 @@
+{
+  "name": "capacitor-query-http",
+  "version": "0.1.0",
+  "description": "Capacitor plugin that sends HTTP requests with any method (e.g. QUERY) on Android via OkHttp.",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "files": [
+    "src/",
+    "android/src/main/",
+    "android/build.gradle"
+  ],
+  "keywords": ["capacitor", "plugin", "native", "http", "query"],
+  "license": "UNLICENSED",
+  "private": true,
+  "peerDependencies": {
+    "@capacitor/core": ">=8.0.0"
+  },
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  }
+}
